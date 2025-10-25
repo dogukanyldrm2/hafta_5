@@ -1,0 +1,34 @@
+create database bakkal
+go
+use bakkal;
+go
+create table bakkal1(
+bakkal_id int,
+bakkal_ad varchar(20),
+müsteri_id int,
+borc_id int,
+satis_id int,
+urun_id int,
+kasa money)
+create table ürünler(
+urun_id int primary key,
+urun_adi varchar(20),
+urunsonkullanmatarihi datetime,
+alis_fiyati money,
+satis_fiyati money)
+create table toptancı(
+kasa_id int,
+kasa_adedi int,
+kasa_fiyat money)
+create table musteri(
+musteri_id int,
+musteri_ad varchar(10))
+create table borclar(
+borc_id int,
+borclunun_adi varchar(10))
+create table satislar( 
+satis_id int,
+musteri_id int,
+borc_id int,
+urun_id int,
+kasa_id int)
